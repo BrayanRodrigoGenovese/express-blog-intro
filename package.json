@@ -1,0 +1,12 @@
+{
+  "name": "express-blog-intro",
+  "version": "1.0.0",
+  "description": "second nodejs exercise (boolean)",
+  "license": "ISC",
+  "author": "Brayan Rodrigo Genovese brayanrodrigogenovese@gmail.com",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
